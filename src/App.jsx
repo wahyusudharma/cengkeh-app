@@ -45,7 +45,7 @@ export default function App() {
       <div className="flex gap-4 mx-6 mt-6">
         <div className="flex-1 bg-[#40802D] rounded-xl p-4 min-h-[100px]">
           <h2 className="font-bold text-[15px] text-white">Akurasi</h2>
-          <p className="text-white text-[24px] font-bold mt-1">79%</p>
+          <p className="text-white text-[24px] font-bold mt-1">80%</p>
         </div>
         <div className="flex-1 bg-[#40802D] rounded-xl p-4 min-h-[100px]">
           <h2 className="font-bold text-[15px] text-white">Metode</h2>
